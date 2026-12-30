@@ -4,14 +4,14 @@
 
 I work at the intersection of infrastructure operations, systems engineering and healthcare IT. My focus is on clear diagnostics, reliable system integration and practical tools that make technical support easier to understand, verify and maintain.
 
-## Projects
+## Open-source portfolio
 
-| Project | Focus | Status |
+| Project | Focus | Public status |
 | --- | --- | --- |
+| [ShadowDock](https://github.com/barancennet-wq/ShadowDock) | Windows infrastructure diagnostics and controlled administration | Documentation, roadmap and release policy available; Windows acceptance pending |
+| [Domain Studio](https://github.com/barancennet-wq/Domain-Studio) | Directory services, configuration assessment and structured infrastructure evidence | Documentation and fictional evidence example; source review pending |
+| [Failover Test Center](https://github.com/barancennet-wq/Failover-Test-Center) | Resilience planning, recovery readiness and repeatable infrastructure validation | Documentation and fictional readiness worksheet; source review pending |
 | [ShadowConnect](https://github.com/barancennet-wq/ShadowConnect) | Consent-based remote support and session safety | Early local prototype; platform integration pending |
-| ShadowDock | Windows infrastructure diagnostics and controlled administration | Development; source publication and Windows acceptance pending |
-| Domain Studio | Directory services, configuration assessment and structured infrastructure evidence | Generic open-source preparation |
-| Failover Test Center | Resilience planning, recovery readiness and repeatable infrastructure validation | Generic documentation and synthetic test preparation |
 
 These projects are intended for authorized systems only. Published examples use synthetic data, with no customer details, credentials or private configurations.
 
@@ -28,3 +28,5 @@ Ich arbeite im Bereich IT-Infrastruktur, Systemintegration und technischer Field
 ## Türkçe
 
 IT altyapısı, sistem entegrasyonu ve teknik saha servisi alanında çalışıyorum. Windows/Linux yönetimi ve sağlık teknolojileri deneyimimi; güvenli, anlaşılır ve sürdürülebilir altyapı araçlarına dönüştürmeye odaklanıyorum. Açık kaynak iş birliklerine ve teknik bilgi paylaşımına açığım.
+
+[LinkedIn](https://www.linkedin.com/in/baran-cennet-122486210/)
